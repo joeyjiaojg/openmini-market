@@ -1,0 +1,16 @@
+{
+  "v": 2,
+  "kdf": "PBKDF2-HMAC-SHA256",
+  "iter": 200000,
+  "catalog": "catalog.enc",
+  "updated": "",
+  "users": [
+    {
+      "name": "joey",
+      "salt": "mv9RXuu8QzWZOERzw6bWQA==",
+      "iter": 200000,
+      "wrap": "T01WMcnOQcTjJtP+cQkDLXbsX+2CLQgE9gs4rDtCl8r30Ojf5/rWPWVP1Pq/Tz15b1sTQ5LVTQTB/uUUg7R8Lw=="
+    }
+  ],
+  "note": "全部文件 AES-256-GCM 加密；主密钥随机生成，每个账号各有一份用口令派生的密钥信封，仓里不含密钥或明文。"
+}
