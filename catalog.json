@@ -93,9 +93,9 @@
     {
       "id": "scan",
       "name": "扫描宝",
-      "version": "1.1.0",
-      "versionCode": 5,
-      "file": "scan-v1.1.0.zip",
+      "version": "1.1.1",
+      "versionCode": 6,
+      "file": "scan-v1.1.1.zip",
       "category": "工具",
       "icon": "扫",
       "desc": "拍照/相册导入 → 自动找边裁边与透视校正 → 灰度/黑白增强 → 自动擦除手写笔迹（含手动补擦）→ 多页排序 → 生成 PDF；保存到 Download/OpenMini/Scan/ 并一键分享到微信。纯离线，不上传、无账号。需宿主 v1.7.0+ 才能调起相机/相册。",
