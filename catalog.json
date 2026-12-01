@@ -104,14 +104,15 @@
     {
       "id": "scan",
       "name": "扫描宝",
-      "version": "1.2.6",
-      "versionCode": 13,
-      "file": "scan-v1.2.6.zip",
+      "version": "1.2.7",
+      "versionCode": 14,
+      "file": "scan-v1.2.7.zip",
       "category": "工具",
       "icon": "扫",
       "desc": "全屏预览 + 四个蓝色主按钮；拍照自动框住主体A4纸（多纸只框一张）；笔画宽度去手写（黑蓝笔迹可擦、印刷保留）；PDF 分享到微信。纯离线无账号。需宿主 v1.7.1+。",
-      "updated": "2026-11-29",
-      "changelog": "1.0.0：拍照/相册识别，支持宿主 WebView 文件选择"
+      "updated": "2026-12-01",
+      "changelog": "1.2.7：修复一键去手写报 rd is not defined；1.0.0：拍照/相册识别，支持宿主 WebView 文件选择",
+      "sha256": "33da0f612bc8cc21268f37c71af32cb77a533473b27cc2a9d8a1f3ad938bc932"
     },
     {
       "id": "calc",
