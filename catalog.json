@@ -18,12 +18,13 @@
     {
       "id": "xiangqi",
       "name": "楚汉象棋",
-      "version": "1.9.0",
-      "versionCode": 10,
-      "file": "xiangqi-v1.9.0.zip",
+      "version": "2.0.0",
+      "versionCode": 11,
+      "file": "xiangqi-v2.0.0.zip",
       "category": "游戏",
       "icon": "棋",
-      "desc": "楚汉象棋 · 宗师/棋圣AI · 可配置步数上限"
+      "desc": "楚汉象棋 · 宗师/棋圣AI · 棋谱复盘与残局预设 · 可配置步数上限",
+      "sha256": "410bc144621f33de71d1e810d71150f38359b2870c3f3e8948e3fcda498a374b"
     },
     {
       "id": "wordbuddy",
@@ -71,13 +72,14 @@
     {
       "id": "news",
       "name": "每日资讯",
-      "version": "1.2.4",
-      "versionCode": 7,
-      "file": "news-v1.2.4.zip",
+      "version": "1.2.5",
+      "versionCode": 8,
+      "file": "news-v1.2.5.zip",
       "category": "资讯",
       "icon": "资",
-      "desc": "竖屏资讯：速览(国内外15条)、国内科技、中新网财经、AI、Hacker News全球科技；左右滑动切换栏目、标题最长3行（字号放大仍生效）、窄屏刷新按钮不溢出、内置阅读面板、多镜像切换、离线缓存",
-      "updated": "2026-11-24"
+      "desc": "竖屏资讯：速览、国内科技、财经、AI、全球科技；左右滑动切栏、收藏/已读标记、内置阅读面板、多镜像切换、离线缓存",
+      "updated": "2026-12-01",
+      "sha256": "3029e3f3c386174206fde9d64f401e531d309727a7073783cc01723c7c20bbfb"
     },
     {
       "id": "metronome",
