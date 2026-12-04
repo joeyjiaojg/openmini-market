@@ -20,14 +20,14 @@
     {
       "id": "xiangqi",
       "name": "楚汉象棋",
-      "version": "2.0.0",
-      "versionCode": 11,
-      "file": "xiangqi-v2.0.0.zip",
+      "version": "2.0.1",
+      "versionCode": 12,
+      "file": "xiangqi-v2.0.1.zip",
       "category": "游戏",
       "icon": "棋",
-      "desc": "楚汉象棋 · 宗师/棋圣AI · 棋谱复盘与残局预设 · 可配置步数上限",
-      "sha256": "410bc144621f33de71d1e810d71150f38359b2870c3f3e8948e3fcda498a374b",
-      "changelog": "2.0.0：新增完整棋谱复盘（逐步回看/复制棋谱）与两局残局预设（单车守和、炮马争锋）"
+      "desc": "楚汉象棋 · 宗师/棋圣AI · 神念推演 · 走棋轨迹 · 棋谱复盘与残局预设",
+      "sha256": "f62dbe58009fbe76bb79eaa263b33142970938777ac454d41f3b441e1faa9199",
+      "changelog": "2.0.1：新增神念推演（多色箭头预判对手思路）、最近一步走棋轨迹箭头；2.0.0：棋谱复盘与两局残局预设"
     },
     {
       "id": "wordbuddy",
