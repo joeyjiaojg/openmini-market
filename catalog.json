@@ -141,15 +141,15 @@
     {
       "id": "wordquest",
       "name": "单词行动",
-      "version": "1.0.0",
-      "versionCode": 1,
-      "file": "wordquest-v1.0.0.zip",
+      "version": "1.1.1",
+      "versionCode": 2,
+      "file": "wordquest-v1.1.1.zip",
       "category": "学习",
       "icon": "词",
-      "desc": "把背单词做成闯关射击：8 本词书、看词选意/看意选词/拼写三题型、答对开枪答错掉血、错词下轮复习、收藏词单、学员招募，离线可玩",
+      "desc": "把背单词做成闯关射击：8 本词书、看词选意/看意选词/拼写三题型、子弹击中正确词爆炸、打错 FAIL 掉血、单词语音朗读、错词复习、学员招募，离线可玩",
       "updated": "2026-12-05",
-      "changelog": "1.0.0：8 本词书（ECDICT 5 本 + WordBuddy 3 本），四种模式三题型，答对开枪/错词复习/学员招募保底，localStorage 存档",
-      "sha256": "ed882eec3b1b420dd9a681e25988b0d48541cf86fc6cd22508e5af6df43ea734"
+      "changelog": "1.1.1：射击互动重做（子弹飞向靶子、命中爆炸粒子、打错 FAIL 屏幕震动掉血）、单词语音朗读（出题自动读+手动按钮）、Web Audio 枪声爆炸音效、修复横屏选项显示不全。1.0.0：8 本词书、四种模式三题型、错词复习、学员招募保底",
+      "sha256": "4cadac6c6b66c73f870c3f3accc0d08127f7e2c5ce3caf73d04ca85411e30c39"
     }
   ]
 }
